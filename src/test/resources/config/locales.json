@@ -1,0 +1,84 @@
+{
+  "locales": {
+    "US": {
+      "url": "https://www.americanexpress.com",
+      "language": "en-US",
+      "country": "United States",
+      "currency": "USD",
+      "timezone": "America/New_York",
+      "expectedTitle": "Credit Cards, Rewards & Banking | American Express",
+      "loginButtonText": "Log In",
+      "signUpText": "Become a Member"
+    },
+    "UK": {
+      "url": "https://www.americanexpress.com/uk",
+      "language": "en-GB",
+      "country": "United Kingdom",
+      "currency": "GBP",
+      "timezone": "Europe/London",
+      "expectedTitle": "Credit Cards, Rewards & Banking | American Express UK",
+      "loginButtonText": "Log In",
+      "signUpText": "Apply Now"
+    },
+    "CANADA": {
+      "url": "https://www.americanexpress.com/ca/en",
+      "language": "en-CA",
+      "country": "Canada",
+      "currency": "CAD",
+      "timezone": "America/Toronto",
+      "expectedTitle": "Credit Cards, Rewards & Banking | American Express Canada",
+      "loginButtonText": "Log In",
+      "signUpText": "Apply Now"
+    },
+    "AUSTRALIA": {
+      "url": "https://www.americanexpress.com/au",
+      "language": "en-AU",
+      "country": "Australia",
+      "currency": "AUD",
+      "timezone": "Australia/Sydney",
+      "expectedTitle": "Credit Cards, Rewards & Banking | American Express Australia",
+      "loginButtonText": "Log In",
+      "signUpText": "Apply Now"
+    },
+    "GERMANY": {
+      "url": "https://www.americanexpress.com/de",
+      "language": "de-DE",
+      "country": "Germany",
+      "currency": "EUR",
+      "timezone": "Europe/Berlin",
+      "expectedTitle": "Kreditkarten, Rewards & Banking | American Express Deutschland",
+      "loginButtonText": "Anmelden",
+      "signUpText": "Jetzt beantragen"
+    },
+    "FRANCE": {
+      "url": "https://www.americanexpress.com/fr",
+      "language": "fr-FR",
+      "country": "France",
+      "currency": "EUR",
+      "timezone": "Europe/Paris",
+      "expectedTitle": "Cartes de crédit, Rewards & Banking | American Express France",
+      "loginButtonText": "Se connecter",
+      "signUpText": "Faire une demande"
+    },
+    "JAPAN": {
+      "url": "https://www.americanexpress.com/jp",
+      "language": "ja-JP",
+      "country": "Japan",
+      "currency": "JPY",
+      "timezone": "Asia/Tokyo",
+      "expectedTitle": "クレジットカード、リワード&バンキング | アメリカン・エキスプレス",
+      "loginButtonText": "ログイン",
+      "signUpText": "お申し込み"
+    },
+    "INDIA": {
+      "url": "https://www.americanexpress.com/in",
+      "language": "en-IN",
+      "country": "India",
+      "currency": "INR",
+      "timezone": "Asia/Kolkata",
+      "expectedTitle": "Credit Cards, Rewards & Banking | American Express India",
+      "loginButtonText": "Log In",
+      "signUpText": "Apply Now"
+    }
+  }
+} 

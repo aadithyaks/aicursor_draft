@@ -1,0 +1,59 @@
+{
+  "browsers": {
+    "chrome": {
+      "browserName": "chrome",
+      "headless": false,
+      "windowSize": "1920,1080",
+      "arguments": [
+        "--disable-blink-features=AutomationControlled",
+        "--disable-extensions",
+        "--no-sandbox",
+        "--disable-dev-shm-usage",
+        "--disable-gpu",
+        "--remote-allow-origins=*"
+      ],
+      "downloadDirectory": "target/downloads"
+    },
+    "firefox": {
+      "browserName": "firefox",
+      "headless": false,
+      "windowSize": "1920,1080",
+      "preferences": {
+        "dom.webnotifications.enabled": false,
+        "dom.push.enabled": false
+      },
+      "downloadDirectory": "target/downloads"
+    },
+    "edge": {
+      "browserName": "edge",
+      "headless": false,
+      "windowSize": "1920,1080",
+      "arguments": [
+        "--disable-blink-features=AutomationControlled",
+        "--disable-extensions",
+        "--no-sandbox",
+        "--disable-dev-shm-usage"
+      ],
+      "downloadDirectory": "target/downloads"
+    },
+    "chrome_headless": {
+      "browserName": "chrome",
+      "headless": true,
+      "windowSize": "1920,1080",
+      "arguments": [
+        "--disable-blink-features=AutomationControlled",
+        "--disable-extensions",
+        "--no-sandbox",
+        "--disable-dev-shm-usage",
+        "--disable-gpu",
+        "--remote-allow-origins=*",
+        "--headless=new"
+      ],
+      "downloadDirectory": "target/downloads"
+    }
+  },
+  "defaultBrowser": "chrome",
+  "defaultTimeout": 30,
+  "implicitWait": 10,
+  "pageLoadTimeout": 60
+} 

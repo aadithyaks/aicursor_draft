@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="AmexDataDrivenTestSuite" parallel="tests" thread-count="6" verbose="2">
+    <parameter name="suite.type" value="data-driven"/>
+    
+    <!-- Data-Driven Tests with US locale -->
+    <test name="US_DataDriven_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.DataDrivenTests">
+                <methods>
+                    <include name="testCurrencyByLocale"/>
+                    <include name="testUserDataValidation"/>
+                    <include name="testAddressDataValidation"/>
+                    <include name="testValidationRules"/>
+                    <include name="testCreditCardData"/>
+                    <include name="testFormData"/>
+                    <include name="testTimeoutValues"/>
+                    <include name="testNavigationMenuData"/>
+                    <include name="testDataManagerCache"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Data-Driven Tests with UK locale -->
+    <test name="UK_DataDriven_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="UK"/>
+        <classes>
+            <class name="com.amex.automation.tests.DataDrivenTests">
+                <methods>
+                    <include name="testCurrencyByLocale"/>
+                    <include name="testUserDataValidation"/>
+                    <include name="testAddressDataValidation"/>
+                    <include name="testValidationRules"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Data-Driven Tests with Germany locale -->
+    <test name="Germany_DataDriven_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="GERMANY"/>
+        <classes>
+            <class name="com.amex.automation.tests.DataDrivenTests">
+                <methods>
+                    <include name="testCurrencyByLocale"/>
+                    <include name="testUserDataValidation"/>
+                    <include name="testAddressDataValidation"/>
+                    <include name="testValidationRules"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Data-Driven Tests with Japan locale -->
+    <test name="Japan_DataDriven_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="JAPAN"/>
+        <classes>
+            <class name="com.amex.automation.tests.DataDrivenTests">
+                <methods>
+                    <include name="testCurrencyByLocale"/>
+                    <include name="testUserDataValidation"/>
+                    <include name="testAddressDataValidation"/>
+                    <include name="testValidationRules"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Search Term Tests across multiple locales -->
+    <test name="SearchTerms_DataDriven_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.DataDrivenTests">
+                <methods>
+                    <include name="testSearchWithLocaleTerms"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Random Data Generation Tests -->
+    <test name="RandomData_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.DataDrivenTests">
+                <methods>
+                    <include name="testRandomDataGeneration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite> 

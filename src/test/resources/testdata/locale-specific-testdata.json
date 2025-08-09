@@ -1,0 +1,355 @@
+{
+  "US": {
+    "currency": "USD",
+    "currencySymbol": "$",
+    "phoneFormat": "+1-XXX-XXX-XXXX",
+    "ssnFormat": "XXX-XX-XXXX",
+    "zipCodeFormat": "XXXXX",
+    "dateFormat": "MM/DD/YYYY",
+    "users": {
+      "standardUser": {
+        "firstName": "Michael",
+        "lastName": "Johnson",
+        "email": "michael.johnson@ustestemail.com",
+        "phone": "+1-555-0199",
+        "ssn": "555-44-3333",
+        "income": "$75,000"
+      }
+    },
+    "addresses": {
+      "residential": {
+        "street": "456 Oak Avenue",
+        "city": "Chicago",
+        "state": "IL",
+        "zipCode": "60601",
+        "country": "United States"
+      },
+      "business": {
+        "street": "789 Business Blvd",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zipCode": "90210",
+        "country": "United States"
+      }
+    },
+    "searchTerms": [
+      "cash back credit card",
+      "travel rewards card",
+      "business credit card",
+      "student credit card",
+      "balance transfer"
+    ],
+    "validationRules": {
+      "zipCode": "^\\d{5}(-\\d{4})?$",
+      "phone": "^\\+1-\\d{3}-\\d{3}-\\d{4}$",
+      "ssn": "^\\d{3}-\\d{2}-\\d{4}$"
+    }
+  },
+  "UK": {
+    "currency": "GBP",
+    "currencySymbol": "£",
+    "phoneFormat": "+44-XXXX-XXXXXX",
+    "postcodeFormat": "XX## #XX",
+    "dateFormat": "DD/MM/YYYY",
+    "users": {
+      "standardUser": {
+        "firstName": "James",
+        "lastName": "Smith",
+        "email": "james.smith@uktestemail.co.uk",
+        "phone": "+44-20-7946-0958",
+        "nationalInsurance": "AB123456C",
+        "income": "£45,000"
+      }
+    },
+    "addresses": {
+      "residential": {
+        "street": "123 Royal Street",
+        "city": "Manchester",
+        "postcode": "M1 1AA",
+        "country": "United Kingdom"
+      },
+      "business": {
+        "street": "456 Business Park",
+        "city": "Birmingham",
+        "postcode": "B1 1BB",
+        "country": "United Kingdom"
+      }
+    },
+    "searchTerms": [
+      "cashback credit card",
+      "travel credit card",
+      "business charge card",
+      "rewards programme",
+      "contactless payment"
+    ],
+    "validationRules": {
+      "postcode": "^[A-Z]{1,2}[0-9]{1,2}[A-Z]?\\s?[0-9][A-Z]{2}$",
+      "phone": "^\\+44-\\d{2,4}-\\d{6,8}$",
+      "nationalInsurance": "^[A-Z]{2}\\d{6}[A-Z]$"
+    }
+  },
+  "CANADA": {
+    "currency": "CAD",
+    "currencySymbol": "C$",
+    "phoneFormat": "+1-XXX-XXX-XXXX",
+    "postalCodeFormat": "X#X #X#",
+    "dateFormat": "DD/MM/YYYY",
+    "users": {
+      "standardUser": {
+        "firstName": "Sarah",
+        "lastName": "Thompson",
+        "email": "sarah.thompson@catestemail.ca",
+        "phone": "+1-416-555-0123",
+        "sin": "123-456-789",
+        "income": "C$65,000"
+      }
+    },
+    "addresses": {
+      "residential": {
+        "street": "123 Maple Street",
+        "city": "Toronto",
+        "province": "ON",
+        "postalCode": "M5V 3A8",
+        "country": "Canada"
+      },
+      "business": {
+        "street": "456 Business Avenue",
+        "city": "Vancouver",
+        "province": "BC",
+        "postalCode": "V6B 1A1",
+        "country": "Canada"
+      }
+    },
+    "searchTerms": [
+      "cash back credit card",
+      "travel rewards card",
+      "business credit card",
+      "no annual fee card",
+      "low interest rate"
+    ],
+    "validationRules": {
+      "postalCode": "^[A-Z]\\d[A-Z]\\s?\\d[A-Z]\\d$",
+      "phone": "^\\+1-\\d{3}-\\d{3}-\\d{4}$",
+      "sin": "^\\d{3}-\\d{3}-\\d{3}$"
+    }
+  },
+  "GERMANY": {
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "phoneFormat": "+49-XX-XXXXXXXX",
+    "postalCodeFormat": "#####",
+    "dateFormat": "DD.MM.YYYY",
+    "users": {
+      "standardUser": {
+        "firstName": "Klaus",
+        "lastName": "Müller",
+        "email": "klaus.mueller@detestemail.de",
+        "phone": "+49-30-12345678",
+        "steuerNummer": "123/456/78901",
+        "income": "€55,000"
+      }
+    },
+    "addresses": {
+      "residential": {
+        "street": "Hauptstraße 123",
+        "city": "Berlin",
+        "postalCode": "10115",
+        "country": "Deutschland"
+      },
+      "business": {
+        "street": "Geschäftsstraße 456",
+        "city": "München",
+        "postalCode": "80331",
+        "country": "Deutschland"
+      }
+    },
+    "searchTerms": [
+      "kreditkarte",
+      "geschäftskarte",
+      "reisebelohnungen",
+      "cashback karte",
+      "kostenloses konto"
+    ],
+    "validationRules": {
+      "postalCode": "^\\d{5}$",
+      "phone": "^\\+49-\\d{2,4}-\\d{6,8}$",
+      "steuerNummer": "^\\d{3}/\\d{3}/\\d{5}$"
+    }
+  },
+  "FRANCE": {
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "phoneFormat": "+33-X-XX-XX-XX-XX",
+    "postalCodeFormat": "#####",
+    "dateFormat": "DD/MM/YYYY",
+    "users": {
+      "standardUser": {
+        "firstName": "Pierre",
+        "lastName": "Dubois",
+        "email": "pierre.dubois@frtestemail.fr",
+        "phone": "+33-1-42-86-83-12",
+        "nir": "1234567890123",
+        "income": "€50,000"
+      }
+    },
+    "addresses": {
+      "residential": {
+        "street": "123 Rue de la Paix",
+        "city": "Paris",
+        "postalCode": "75001",
+        "country": "France"
+      },
+      "business": {
+        "street": "456 Avenue des Affaires",
+        "city": "Lyon",
+        "postalCode": "69001",
+        "country": "France"
+      }
+    },
+    "searchTerms": [
+      "carte de crédit",
+      "carte d'entreprise",
+      "récompenses voyage",
+      "cashback",
+      "compte gratuit"
+    ],
+    "validationRules": {
+      "postalCode": "^\\d{5}$",
+      "phone": "^\\+33-\\d-\\d{2}-\\d{2}-\\d{2}-\\d{2}$",
+      "nir": "^\\d{13}$"
+    }
+  },
+  "JAPAN": {
+    "currency": "JPY",
+    "currencySymbol": "¥",
+    "phoneFormat": "+81-X-XXXX-XXXX",
+    "postalCodeFormat": "###-####",
+    "dateFormat": "YYYY/MM/DD",
+    "users": {
+      "standardUser": {
+        "firstName": "田中",
+        "lastName": "太郎",
+        "email": "tanaka.taro@jptestemail.jp",
+        "phone": "+81-3-1234-5678",
+        "myNumber": "123456789012",
+        "income": "¥6,000,000"
+      }
+    },
+    "addresses": {
+      "residential": {
+        "street": "東京都新宿区西新宿1-1-1",
+        "city": "東京",
+        "postalCode": "160-0023",
+        "country": "日本"
+      },
+      "business": {
+        "street": "大阪府大阪市中央区難波2-2-2",
+        "city": "大阪",
+        "postalCode": "542-0076",
+        "country": "日本"
+      }
+    },
+    "searchTerms": [
+      "クレジットカード",
+      "ビジネスカード",
+      "旅行特典",
+      "キャッシュバック",
+      "年会費無料"
+    ],
+    "validationRules": {
+      "postalCode": "^\\d{3}-\\d{4}$",
+      "phone": "^\\+81-\\d-\\d{4}-\\d{4}$",
+      "myNumber": "^\\d{12}$"
+    }
+  },
+  "AUSTRALIA": {
+    "currency": "AUD",
+    "currencySymbol": "A$",
+    "phoneFormat": "+61-X-XXXX-XXXX",
+    "postalCodeFormat": "####",
+    "dateFormat": "DD/MM/YYYY",
+    "users": {
+      "standardUser": {
+        "firstName": "Robert",
+        "lastName": "Williams",
+        "email": "robert.williams@autestemail.com.au",
+        "phone": "+61-2-9876-5432",
+        "tfn": "123456789",
+        "income": "A$70,000"
+      }
+    },
+    "addresses": {
+      "residential": {
+        "street": "123 Harbour Street",
+        "city": "Sydney",
+        "state": "NSW",
+        "postalCode": "2000",
+        "country": "Australia"
+      },
+      "business": {
+        "street": "456 Collins Street",
+        "city": "Melbourne",
+        "state": "VIC",
+        "postalCode": "3000",
+        "country": "Australia"
+      }
+    },
+    "searchTerms": [
+      "credit card",
+      "business card",
+      "travel rewards",
+      "cashback card",
+      "no annual fee"
+    ],
+    "validationRules": {
+      "postalCode": "^\\d{4}$",
+      "phone": "^\\+61-\\d-\\d{4}-\\d{4}$",
+      "tfn": "^\\d{9}$"
+    }
+  },
+  "INDIA": {
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "phoneFormat": "+91-XXXXX-XXXXX",
+    "pinCodeFormat": "######",
+    "dateFormat": "DD/MM/YYYY",
+    "users": {
+      "standardUser": {
+        "firstName": "Raj",
+        "lastName": "Patel",
+        "email": "raj.patel@intestemail.in",
+        "phone": "+91-98765-43210",
+        "pan": "ABCDE1234F",
+        "income": "₹800,000"
+      }
+    },
+    "addresses": {
+      "residential": {
+        "street": "123 MG Road",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pinCode": "400001",
+        "country": "India"
+      },
+      "business": {
+        "street": "456 Brigade Road",
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "pinCode": "560001",
+        "country": "India"
+      }
+    },
+    "searchTerms": [
+      "credit card",
+      "business card",
+      "travel rewards",
+      "cashback card",
+      "lifetime free"
+    ],
+    "validationRules": {
+      "pinCode": "^\\d{6}$",
+      "phone": "^\\+91-\\d{5}-\\d{5}$",
+      "pan": "^[A-Z]{5}\\d{4}[A-Z]$"
+    }
+  }
+} 

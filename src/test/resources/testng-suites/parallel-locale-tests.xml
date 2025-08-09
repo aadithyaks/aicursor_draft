@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="AmexMultiLocaleParallelTestSuite" parallel="tests" thread-count="8" verbose="2">
+    <parameter name="suite.parallel" value="true"/>
+    
+    <!-- Listeners for better reporting -->
+    <listeners>
+        <listener class-name="org.testng.reporters.JUnitReportReporter"/>
+        <listener class-name="org.testng.reporters.TestHTMLReporter"/>
+    </listeners>
+
+    <!-- US Locale Tests -->
+    <test name="US_Chrome_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <test name="US_Firefox_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- UK Locale Tests -->
+    <test name="UK_Chrome_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="UK"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <test name="UK_Firefox_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="locale" value="UK"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- Canada Locale Tests -->
+    <test name="Canada_Chrome_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="CANADA"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- Australia Locale Tests -->
+    <test name="Australia_Chrome_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="AUSTRALIA"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- Germany Locale Tests -->
+    <test name="Germany_Chrome_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="GERMANY"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- France Locale Tests -->
+    <test name="France_Chrome_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="FRANCE"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- Japan Locale Tests -->
+    <test name="Japan_Chrome_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="JAPAN"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- India Locale Tests -->
+    <test name="India_Chrome_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="INDIA"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+</suite> 

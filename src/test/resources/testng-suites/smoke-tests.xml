@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="AmexSmokeTestSuite" parallel="tests" thread-count="4" verbose="2">
+    <parameter name="suite.type" value="smoke"/>
+    
+    <!-- US Smoke Tests -->
+    <test name="US_Smoke_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests">
+                <methods>
+                    <include name="testHomePageLoadsSuccessfully"/>
+                    <include name="testPageTitleVerification"/>
+                    <include name="testLoginButtonVisibility"/>
+                    <include name="testLocaleSpecificContent"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- UK Smoke Tests -->
+    <test name="UK_Smoke_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="UK"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests">
+                <methods>
+                    <include name="testHomePageLoadsSuccessfully"/>
+                    <include name="testPageTitleVerification"/>
+                    <include name="testLoginButtonVisibility"/>
+                    <include name="testLocaleSpecificContent"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Germany Smoke Tests -->
+    <test name="Germany_Smoke_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="GERMANY"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests">
+                <methods>
+                    <include name="testHomePageLoadsSuccessfully"/>
+                    <include name="testPageTitleVerification"/>
+                    <include name="testLoginButtonVisibility"/>
+                    <include name="testLocaleSpecificContent"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Japan Smoke Tests -->
+    <test name="Japan_Smoke_Tests" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="JAPAN"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests">
+                <methods>
+                    <include name="testHomePageLoadsSuccessfully"/>
+                    <include name="testPageTitleVerification"/>
+                    <include name="testLoginButtonVisibility"/>
+                    <include name="testLocaleSpecificContent"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite> 

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="AmexCrossBrowserTestSuite" parallel="tests" thread-count="6" verbose="2">
+    <parameter name="suite.type" value="cross-browser"/>
+    
+    <!-- Chrome Tests -->
+    <test name="US_Chrome_CrossBrowser" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- Firefox Tests -->
+    <test name="US_Firefox_CrossBrowser" parallel="false" thread-count="1">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- Edge Tests -->
+    <test name="US_Edge_CrossBrowser" parallel="false" thread-count="1">
+        <parameter name="browser" value="edge"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- Chrome Headless Tests -->
+    <test name="US_ChromeHeadless_CrossBrowser" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome_headless"/>
+        <parameter name="locale" value="US"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- UK Chrome Tests for comparison -->
+    <test name="UK_Chrome_CrossBrowser" parallel="false" thread-count="1">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="locale" value="UK"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- UK Firefox Tests for comparison -->
+    <test name="UK_Firefox_CrossBrowser" parallel="false" thread-count="1">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="locale" value="UK"/>
+        <classes>
+            <class name="com.amex.automation.tests.HomePageTests"/>
+            <class name="com.amex.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+</suite> 
